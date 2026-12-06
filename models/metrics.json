@@ -1,0 +1,122 @@
+{
+  "dataset": "MNIST",
+  "train_size": 60000,
+  "test_size": 10000,
+  "epochs": 5,
+  "device": "cpu",
+  "best_test_accuracy": 0.9935,
+  "final_test_loss": 0.0199,
+  "model_path": "D:\\Full Stack Codes\\Artificial Intelligence\\handwritten-digit-recognizer\\models\\mnist_cnn.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2638,
+      "train_acc": 0.9171,
+      "test_loss": 0.0401,
+      "test_acc": 0.988
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.11,
+      "train_acc": 0.9667,
+      "test_loss": 0.0306,
+      "test_acc": 0.9896
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0846,
+      "train_acc": 0.9736,
+      "test_loss": 0.0248,
+      "test_acc": 0.992
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0703,
+      "train_acc": 0.9781,
+      "test_loss": 0.0225,
+      "test_acc": 0.9925
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0615,
+      "train_acc": 0.9812,
+      "test_loss": 0.0199,
+      "test_acc": 0.9935
+    }
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9938962360122076,
+      "recall": 0.996938775510204,
+      "f1-score": 0.9954151808456444,
+      "support": 980.0
+    },
+    "1": {
+      "precision": 0.9955985915492958,
+      "recall": 0.9964757709251101,
+      "f1-score": 0.9960369881109643,
+      "support": 1135.0
+    },
+    "2": {
+      "precision": 0.991321118611379,
+      "recall": 0.9961240310077519,
+      "f1-score": 0.9937167713871435,
+      "support": 1032.0
+    },
+    "3": {
+      "precision": 0.9960356788899901,
+      "recall": 0.995049504950495,
+      "f1-score": 0.9955423476968797,
+      "support": 1010.0
+    },
+    "4": {
+      "precision": 0.9918946301925026,
+      "recall": 0.9969450101832994,
+      "f1-score": 0.994413407821229,
+      "support": 982.0
+    },
+    "5": {
+      "precision": 0.9955106621773289,
+      "recall": 0.9943946188340808,
+      "f1-score": 0.9949523275378576,
+      "support": 892.0
+    },
+    "6": {
+      "precision": 0.9937106918238994,
+      "recall": 0.9895615866388309,
+      "f1-score": 0.9916317991631799,
+      "support": 958.0
+    },
+    "7": {
+      "precision": 0.9883833494675702,
+      "recall": 0.9931906614785992,
+      "f1-score": 0.9907811741872877,
+      "support": 1028.0
+    },
+    "8": {
+      "precision": 0.9938080495356038,
+      "recall": 0.9887063655030801,
+      "f1-score": 0.9912506433350489,
+      "support": 974.0
+    },
+    "9": {
+      "precision": 0.995004995004995,
+      "recall": 0.9871159563924677,
+      "f1-score": 0.991044776119403,
+      "support": 1009.0
+    },
+    "accuracy": 0.9935,
+    "macro avg": {
+      "precision": 0.9935164003264774,
+      "recall": 0.993450228142392,
+      "f1-score": 0.9934785416204637,
+      "support": 10000.0
+    },
+    "weighted avg": {
+      "precision": 0.9935060186525139,
+      "recall": 0.9935,
+      "f1-score": 0.9934982396999945,
+      "support": 10000.0
+    }
+  }
+}
